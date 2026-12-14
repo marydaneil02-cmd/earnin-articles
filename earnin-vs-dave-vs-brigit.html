@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="EarnIn, Dave and Brigit compared on fees, limits and total cost for a $100 advance." />
+<title>EarnIn vs Dave vs Brigit: Fees, Limits and Which Costs Less</title>
+<style>
+:root{
+  --bg:#ffffff; --surface:#f4f6f4; --surface2:#eef2ee; --ink:#17211b; --muted:#5c6b60;
+  --line:#dce3dc; --accent:#0e6b47; --accent-ink:#ffffff; --accent-soft:#e3f0e8;
+  --warn-bg:#fdf3e3; --warn-line:#ecd9ae; --warn-ink:#6b4e12;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121613; --surface:#1a201b; --surface2:#222a23; --ink:#e9ede9; --muted:#a7b3a9;
+    --line:#2e3830; --accent:#4cc38a; --accent-ink:#0c1a12; --accent-soft:#1d2f24;
+    --warn-bg:#2c2412; --warn-line:#5a4a22; --warn-ink:#e8cf8a;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.topnav{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.topnav a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);min-height:36px;display:inline-flex;align-items:center}
+.topnav a:first-child{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.08;letter-spacing:-.02em;margin:28px 0 10px;font-weight:800}
+.lede{font-size:18px;color:var(--muted);margin:0 0 18px;max-width:680px}
+.answer{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 16px;margin:22px 0}
+.answer h2{margin:0 0 8px;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.answer p{margin:0 0 10px;font-size:16.5px}
+.answer p:last-child{margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.card h3{margin:0 0 6px;font-size:17px;line-height:1.3}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.meta{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:14px;margin-top:12px}
+.btn.light{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.notice{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:var(--radius);padding:16px 18px;margin:18px 0;font-size:15px}
+.notice strong{color:inherit}
+section{padding:26px 0 8px;border-top:1px solid var(--line);margin-top:26px}
+section:first-of-type{border-top:none}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+h2.sec{font-size:clamp(24px,4.5vw,32px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 16px}
+.article-body{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:17.5px;line-height:1.75}
+.article-body h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:20px;line-height:1.3;margin:28px 0 8px}
+.article-body h4{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;margin:20px 0 6px}
+.article-body p{margin:0 0 14px}
+.article-body ul{margin:0 0 16px;padding-left:22px}
+.article-body li{margin-bottom:8px}
+.article-body .callout{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:18px 0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15px;line-height:1.6}
+.table-wrap{margin:16px 0 22px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+th,td{text-align:left;padding:11px 13px;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-size:13px;letter-spacing:.02em}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,th,td{display:block;width:100%}
+  thead{display:none}
+  tr{border-bottom:1px solid var(--line);padding:8px 0}
+  tr:last-child{border-bottom:none}
+  td{border-bottom:none;padding:5px 13px}
+  td::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  td:first-child{font-weight:700}
+}
+.plan-table td:first-child{white-space:nowrap;font-weight:700}
+.badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.03em;padding:3px 9px;border-radius:999px;vertical-align:middle}
+.badge.done{background:var(--accent);color:var(--accent-ink)}
+.badge.planned{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.badge.research{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line)}
+dl.where{display:grid;grid-template-columns:170px 1fr;gap:10px 18px;margin:16px 0}
+@media(max-width:640px){dl.where{grid-template-columns:1fr;gap:4px} dl.where dd{margin:0 0 12px}}
+dl.where dt{font-weight:700}
+dl.where dd{margin:0;color:var(--ink)}
+.small{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 34px;color:var(--muted);font-size:14px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.toc a{font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 13px;min-height:36px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Site"><div class="wrap">
+  <a href="index.html">Cash Advance Guides</a>
+  <a href="how-cash-advance-apps-work.html">How cash advance apps work</a>
+  <a href="earnin-vs-dave-vs-brigit.html">EarnIn vs Dave vs Brigit</a>
+</div></nav>
+<main class="wrap">
+<h1>EarnIn vs Dave vs Brigit: Fees, Limits and Which Costs Less</h1>
+    <div class="article-body">
+      <p>If you only need $100 before payday, the headline maximum on an app’s homepage is the least useful number on the page. What matters is what you can actually get as a new user, what it costs you for that amount, and what leaves your account on payday. This guide compares EarnIn Cash Out, Dave ExtraCash and Brigit Instant Cash on those three questions, using each company’s own published figures checked on 9 December 2026.</p>
+      <div class="callout"><strong>Disclosure:</strong> This article compares cash advance apps for readers in the United States. It is not financial advice. Limits, fees and availability vary by person and by state, and the figures shown in each app for your own account are the ones that apply to you. This site may earn a commission if you use a link here; that does not change the figures in this comparison.</div>
+
+      <h3>The one-line answer</h3>
+      <p>The cheapest app is the one with no mandatory fee on a free transfer. Run the maths on your amount, not on the headline maximum. On a $100 advance for 14 days, EarnIn can cost $0 on a standard transfer, Dave costs at least $10 before any express fee, and Brigit costs a month of membership — $8.99 on Plus — whether you borrow that month or not. The rest of this article shows how those numbers are reached, and when each app still wins despite costing more.</p>
+
+      <h3>The comparison, at a glance</h3>
+      <p>Figures checked 9 December 2026. EarnIn from EarnIn’s own site (Cash Out page, updated 17 September 2026). Dave from Dave’s published ExtraCash fee schedule, checked November–December 2026. Brigit from Brigit’s own site (hellobrigit.com, checked 9 December 2026: $25–$500, no credit check, no late fees) and Brigit’s help-centre pricing article “How much does Brigit cost?” (updated 16 November 2026), cross-checked against Brigit’s Terms of Service. Where Brigit’s own pages disagree, the disagreement is shown, not hidden.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Feature</th><th>EarnIn Cash Out</th><th>Dave ExtraCash</th><th>Brigit Instant Cash</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Feature">Max advance</td><td data-label="EarnIn Cash Out">Up to $200/day, $1,000/pay period. Live Pay on the EarnIn Card is separate: up to $1,500/pay period.</td><td data-label="Dave ExtraCash">$25–$500. Dave says few qualify for $500.</td><td data-label="Brigit Instant Cash">$25–$500. Most qualify for $50–$250; average advance about $72–$73. Maine: $25–$250.</td></tr>
+          <tr><td data-label="Feature">Monthly fee</td><td data-label="EarnIn Cash Out">None. Tips optional.</td><td data-label="Dave ExtraCash">Membership up to $5/month (new members $3 since June 2025).</td><td data-label="Brigit Instant Cash">Plus $8.99/month; Premium $15.99/month. Brigit’s Terms list Plus as $5.99–$9.99/month, so some members pay a different Plus price. Free plan exists but does not include Instant Cash.</td></tr>
+          <tr><td data-label="Feature">Fee per advance</td><td data-label="EarnIn Cash Out">None on standard transfer (1–3 business days, free). Lightning Speed from $3.99.</td><td data-label="Dave ExtraCash">Mandatory overdraft fee on EVERY advance: greater of $5 or 5% — even on the free 3-day transfer. There is no $0 path on Dave.</td><td data-label="Brigit Instant Cash">No per-advance fee on standard delivery. Membership covers it.</td></tr>
+          <tr><td data-label="Feature">Instant delivery</td><td data-label="EarnIn Cash Out">Lightning Speed $3.99–$5.99, in minutes.</td><td data-label="Dave ExtraCash">Free to Dave Checking (seconds); 1.5% to an external debit card; free to an external bank, up to 3 business days.</td><td data-label="Brigit Instant Cash">Express Delivery within about 20 minutes: $0.99–$5.99 on Plus, depending on advance size; free on Premium. Standard delivery (1–3 business days) is free.</td></tr>
+          <tr><td data-label="Feature">New bank account needed?</td><td data-label="EarnIn Cash Out">No — link your existing checking account.</td><td data-label="Dave ExtraCash">Yes — Dave Checking + an ExtraCash account are required.</td><td data-label="Brigit Instant Cash">No — link your existing checking account.</td></tr>
+          <tr><td data-label="Feature">Repayment</td><td data-label="EarnIn Cash Out">Debited around payday.</td><td data-label="Dave ExtraCash">Deducted on your next payday or nearest Friday.</td><td data-label="Brigit Instant Cash">Debited on payday; extensions available.</td></tr>
+          <tr><td data-label="Feature">Credit check / interest / late fees</td><td data-label="EarnIn Cash Out">None.</td><td data-label="Dave ExtraCash">None.</td><td data-label="Brigit Instant Cash">None — no credit check, no interest, no late fees.</td></tr>
+        </tbody></table></div>
+
+      <h3>Worked example: $100 for 14 days</h3>
+      <p>Same amount, same 14 days, three different bills. This is the comparison that matters — not $500 against $500, which almost no new user gets.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Option</th><th>You receive</th><th>Extra cost</th><th>Due on payday</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Option">EarnIn, standard transfer, $0 tip</td><td data-label="You receive">$100 in 1–3 business days</td><td data-label="Extra cost">$0</td><td data-label="Due on payday">$100</td></tr>
+          <tr><td data-label="Option">EarnIn, Lightning Speed, $0 tip</td><td data-label="You receive">$100 in minutes</td><td data-label="Extra cost">From $3.99</td><td data-label="Due on payday">From $103.99</td></tr>
+          <tr><td data-label="Option">Dave, standard transfer (up to 3 business days)</td><td data-label="You receive">$100</td><td data-label="Extra cost">$5 fee (5% of $100) + up to $5 membership = $10</td><td data-label="Due on payday">$110</td></tr>
+          <tr><td data-label="Option">Dave, instant to external debit card</td><td data-label="You receive">$100 in minutes</td><td data-label="Extra cost">$10 + 1.5% ($1.50) = $11.50</td><td data-label="Due on payday">$111.50</td></tr>
+          <tr><td data-label="Option">Brigit Plus, standard delivery</td><td data-label="You receive">$100 in 1–3 business days</td><td data-label="Extra cost">$8.99 (that month’s membership)</td><td data-label="Due on payday">$108.99</td></tr>
+          <tr><td data-label="Option">Brigit Plus, Express Delivery</td><td data-label="You receive">$100 in ~20 minutes</td><td data-label="Extra cost">$8.99 + $0.99–$5.99 = $9.98–$14.98</td><td data-label="Due on payday">$109.98–$114.98</td></tr>
+          <tr><td data-label="Option">Brigit Premium, Express included</td><td data-label="You receive">$100 in ~20 minutes</td><td data-label="Extra cost">$15.99 (that month’s membership)</td><td data-label="Due on payday">$115.99</td></tr>
+        </tbody></table></div>
+      <p>Two things to notice. First, Brigit’s membership is charged whether you borrow that month or not, so one $100 advance in a month costs the full $8.99 on Plus; borrowing twice in the same month does not double the membership, which is the only way Brigit starts to look cheaper per advance. Second, Dave’s $5 fee is unavoidable — it applies even if you wait three days for the money. That is the trap people keep hitting: they choose the free transfer expecting $0, and still pay $5 plus membership.</p>
+
+      <h3>Why first limits are low everywhere</h3>
+      <p>New users almost always start around $50–$100, whatever the advertised maximum says. The apps set a personal limit from what they can verify — regular direct deposits into the same account, a bank they can read cleanly, and a few weeks of history. A $500 maximum is not a promise; on Dave, few qualify for it, and on Brigit most qualify for $50–$250. What moves a limit up over time is steadier, verifiable pay — not a fee, a tip, or a subscription tier. No app in this comparison sells a higher limit.</p>
+
+      <h3>The Dave trap, in plain terms</h3>
+      <p>Dave’s ExtraCash fee schedule charges an overdraft fee of the greater of $5 or 5% on every advance. On $100 that is $5. On $500 it is $25. It is charged on the standard, free transfer as well as on instant delivery, so there is no free route on Dave — only a slower one. Add the membership (up to $5 a month) and a $100 advance costs at least $10 before you pay anything for speed. That does not make Dave a bad app; it makes Dave the wrong app if your whole reason for choosing it was to pay nothing.</p>
+
+      <h3>When Dave wins</h3>
+      <ul>
+        <li>Your income is irregular or gig-based and Dave will approve you where the others will not, or will approve a larger single advance.</li>
+        <li>You need $400 or more in one advance and you qualify for it — EarnIn’s $200-a-day Cash Out cap and Brigit’s typical $50–$250 range will not cover it in one go.</li>
+        <li>You are willing to bank with Dave — Dave Checking is required — and you value the free instant transfer into that account.</li>
+      </ul>
+      <h3>When EarnIn wins</h3>
+      <ul>
+        <li>You have a steady direct deposit into one checking account and a small, one-off gap — a bill landing a few days before payday.</li>
+        <li>You can wait 1–3 business days for a standard transfer and set the tip to $0. That is the only $0 path in this comparison.</li>
+        <li>You do not want a monthly fee, a new bank account, or a per-advance fee eating into a small advance.</li>
+      </ul>
+      <h3>When Brigit wins</h3>
+      <ul>
+        <li>You borrow most months, so one $8.99 membership covers several advances and the per-advance cost falls.</li>
+        <li>You will actually use what Premium adds — Credit Builder and free Express Delivery — and $15.99 a month replaces costs you would pay elsewhere.</li>
+        <li>You want the budgeting, credit-monitoring and identity-theft tools bundled with the advance, rather than the advance alone. If you only want the advance, Brigit is the most expensive way to get $100 in this table.</li>
+      </ul>
+
+      <h3>The payday-debit warning (all three apps)</h3>
+      <p>Whatever you take, plus any fee, comes straight back out on payday — EarnIn debits around payday, Dave deducts on your next payday or nearest Friday, Brigit debits on payday. Only take what next week’s pay can spare after that debit. If the debit leaves the next period short, you have moved the problem, not solved it, and a second advance straight after payday is the sign to stop and call 211 or the biller instead.</p>
+
+      <h3>What to check before you apply</h3>
+      <ul>
+        <li><strong>Your state:</strong> none of these apps operates identically everywhere, and maximums vary by state. Brigit is not available in all states, and Maine caps Brigit advances at $250.</li>
+        <li><strong>Your own limit in the app:</strong> the figure shown to you before you confirm is the only one that applies to you. Do not plan a bill around a headline maximum.</li>
+        <li><strong>The exact fee shown before you confirm:</strong> on Brigit Plus, Express Delivery is shown in the app and ranges from $0.99 to $5.99; on EarnIn, Lightning Speed is shown before you confirm, from $3.99.</li>
+        <li><strong>Whether you need the money today:</strong> if you can wait 1–3 business days, EarnIn’s standard transfer and Brigit’s standard delivery are both free. Paying for speed is a choice, not a requirement — except on Dave, where the $5-or-5% fee applies either way.</li>
+      </ul>
+
+      <h3>The honest summary</h3>
+      <p>For one $100 gap, EarnIn is cheapest at $0 on a standard transfer, Dave costs at least $10, and Brigit costs $8.99 on Plus ($15.99 on Premium) for that month. Dave wins when you need a larger single advance or irregular income; Brigit wins when you borrow often enough, or use Credit Builder enough, for a monthly membership to pay for itself. None of them is extra money — all three debit the full advance, plus fees, on payday.</p>
+      <p class="small" style="font-family:-apple-system,sans-serif">Note: Limits, fees and availability are as published on each company’s own site and terms on 9 December 2026. Brigit’s Plus price is $8.99 a month in its help centre; its Terms list Plus as $5.99–$9.99 a month, so the price shown in the app may differ. Check the figures shown in the app for your own account before you take an advance.</p>
+    </div>
+<footer>
+<p>This page contains no affiliate links. Figures are as published by each company and can change; check the terms shown in the app for your own account before taking an advance. This is general information, not financial advice.</p>
+</footer>
+</main>
+</body>
+</html>

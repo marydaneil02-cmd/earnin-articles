@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="How EarnIn Cash Out works, its limits, transfer speeds and fees, and a $100 advance vs overdraft worked example." />
+<title>How Cash Advance Apps Work (and What They Really Cost)</title>
+<style>
+:root{
+  --bg:#ffffff; --surface:#f4f6f4; --surface2:#eef2ee; --ink:#17211b; --muted:#5c6b60;
+  --line:#dce3dc; --accent:#0e6b47; --accent-ink:#ffffff; --accent-soft:#e3f0e8;
+  --warn-bg:#fdf3e3; --warn-line:#ecd9ae; --warn-ink:#6b4e12;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121613; --surface:#1a201b; --surface2:#222a23; --ink:#e9ede9; --muted:#a7b3a9;
+    --line:#2e3830; --accent:#4cc38a; --accent-ink:#0c1a12; --accent-soft:#1d2f24;
+    --warn-bg:#2c2412; --warn-line:#5a4a22; --warn-ink:#e8cf8a;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.topnav{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.topnav a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);min-height:36px;display:inline-flex;align-items:center}
+.topnav a:first-child{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.08;letter-spacing:-.02em;margin:28px 0 10px;font-weight:800}
+.lede{font-size:18px;color:var(--muted);margin:0 0 18px;max-width:680px}
+.answer{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 16px;margin:22px 0}
+.answer h2{margin:0 0 8px;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.answer p{margin:0 0 10px;font-size:16.5px}
+.answer p:last-child{margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.card h3{margin:0 0 6px;font-size:17px;line-height:1.3}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.meta{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:14px;margin-top:12px}
+.btn.light{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.notice{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:var(--radius);padding:16px 18px;margin:18px 0;font-size:15px}
+.notice strong{color:inherit}
+section{padding:26px 0 8px;border-top:1px solid var(--line);margin-top:26px}
+section:first-of-type{border-top:none}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+h2.sec{font-size:clamp(24px,4.5vw,32px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 16px}
+.article-body{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:17.5px;line-height:1.75}
+.article-body h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:20px;line-height:1.3;margin:28px 0 8px}
+.article-body h4{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;margin:20px 0 6px}
+.article-body p{margin:0 0 14px}
+.article-body ul{margin:0 0 16px;padding-left:22px}
+.article-body li{margin-bottom:8px}
+.article-body .callout{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:18px 0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15px;line-height:1.6}
+.table-wrap{margin:16px 0 22px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+th,td{text-align:left;padding:11px 13px;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-size:13px;letter-spacing:.02em}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,th,td{display:block;width:100%}
+  thead{display:none}
+  tr{border-bottom:1px solid var(--line);padding:8px 0}
+  tr:last-child{border-bottom:none}
+  td{border-bottom:none;padding:5px 13px}
+  td::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  td:first-child{font-weight:700}
+}
+.plan-table td:first-child{white-space:nowrap;font-weight:700}
+.badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.03em;padding:3px 9px;border-radius:999px;vertical-align:middle}
+.badge.done{background:var(--accent);color:var(--accent-ink)}
+.badge.planned{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.badge.research{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line)}
+dl.where{display:grid;grid-template-columns:170px 1fr;gap:10px 18px;margin:16px 0}
+@media(max-width:640px){dl.where{grid-template-columns:1fr;gap:4px} dl.where dd{margin:0 0 12px}}
+dl.where dt{font-weight:700}
+dl.where dd{margin:0;color:var(--ink)}
+.small{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 34px;color:var(--muted);font-size:14px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.toc a{font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 13px;min-height:36px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Site"><div class="wrap">
+  <a href="index.html">Cash Advance Guides</a>
+  <a href="how-cash-advance-apps-work.html">How cash advance apps work</a>
+  <a href="earnin-vs-dave-vs-brigit.html">EarnIn vs Dave vs Brigit</a>
+</div></nav>
+<main class="wrap">
+<h1>How Cash Advance Apps Work (and What They Really Cost)</h1>
+    <div class="article-body">
+      <p>If you are searching “borrow $100 until payday,” you probably do not need a lecture. You need three things before you tap anything: how much you can actually get, what it will cost, and what leaves your account on payday. This guide covers all three for EarnIn Cash Out, so you can compare it honestly against an overdraft fee and the non-app options.</p>
+
+      <h3>How a cash advance app works, step by step</h3>
+      <ul>
+        <li><strong>Connect your bank.</strong> You download the app and connect the bank account where your pay is deposited. The app needs to see your pay coming in before it will offer you anything.</li>
+        <li><strong>Verify your income or hours.</strong> The app checks your earnings and, for hourly workers, your hours or timesheets, to estimate how much of your next paycheck you have already earned.</li>
+        <li><strong>Request a Cash Out.</strong> If you are eligible, you choose an amount up to your limit and request a Cash Out. You also choose how fast the money moves — and that choice is where a fee can appear.</li>
+        <li><strong>Payday debit.</strong> On payday, the app debits your account for the full advance, plus any Lightning Speed fee and any tip you left. Plan for that: your next paycheck will be smaller by the whole amount, not just the fee.</li>
+      </ul>
+      <p>Eligibility and availability vary, and EarnIn is not available in every state. Check that it operates in your state, and read the terms in the app, before relying on it for a bill that is due.</p>
+
+      <h3>How much you can get: EarnIn Cash Out limits</h3>
+      <p>EarnIn Cash Out lets eligible members access up to $200 a day and up to $1,000 per pay period. Those are maximums, not a promise for any one person. Your personal limit is set for you, it varies by user, and new members start lower. A first-time limit commonly comes in around $100, which is why searching for $100 is realistic for a first Cash Out — and why planning to get $500 on day one usually is not.</p>
+      <p>Two things explain most of the conflicting numbers you will see online:</p>
+      <ul>
+        <li><strong>Older figures.</strong> In June 2026, EarnIn’s own posts described limits of $150 a day and $750 between paydays. Those are older, lower figures. The current figures on EarnIn’s site are the $200-a-day and $1,000-per-pay-period maximums above.</li>
+        <li><strong>State differences.</strong> Maximums also vary by state. EarnIn lists a $150 limit in Maryland and a $100 limit in New York and Washington, DC, for example, so a limit quoted by someone in another state may never apply to you.</li>
+      </ul>
+      <div class="callout"><strong>Do not mix this up: Live Pay is not Cash Out.</strong> EarnIn also offers Live Pay on the EarnIn Card: pay in real time as you earn it, up to $1,500 per pay period, with no $200 daily maximum. That is a separate, card-based feature. Everything else here — the $200-a-day cap, transfer speeds, and costs — is about Cash Out to your bank account, not Live Pay.</div>
+
+      <h3>What it really costs</h3>
+      <p>A standard Cash Out has no mandatory fee, but it would be wrong to call the app simply “free”: if you want the money instantly, or you choose to leave a tip, you will pay. Here is the full picture:</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Cost</th><th>What you pay</th><th>What to know</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Cost">Standard transfer</td><td data-label="What you pay">No fee</td><td data-label="What to know">Arrives in 1–3 business days</td></tr>
+          <tr><td data-label="Cost">Lightning Speed</td><td data-label="What you pay">From $3.99</td><td data-label="What to know">For instant transfer; the exact fee is shown before you confirm</td></tr>
+          <tr><td data-label="Cost">Tip</td><td data-label="What you pay">$0 if you choose</td><td data-label="What to know">Tips are optional and can be set to $0</td></tr>
+        </tbody></table></div>
+      <p>So the advance itself can cost you nothing extra if you can wait for a standard transfer and set the tip to $0. The moment you need the money in minutes, the Lightning Speed fee applies — from $3.99 for the amounts in this article. Either way, remember the payday rule: the advance, plus any fee and any tip, is debited from your account on payday.</p>
+
+      <h3>A worked example: a $100 advance vs a $35 overdraft fee</h3>
+      <p>Say a $100 utility bill is due tomorrow, your account is nearly empty, and payday is four days away. Letting the payment go through and overdrawing the account could trigger a $35 overdraft fee. Here is how a $100 Cash Out compares:</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Option</th><th>You receive / cover</th><th>Extra cost</th><th>Due on payday</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Option">$100 Cash Out, standard transfer, $0 tip</td><td data-label="You receive / cover">$100</td><td data-label="Extra cost">$0</td><td data-label="Due on payday">$100 debited</td></tr>
+          <tr><td data-label="Option">$100 Cash Out, Lightning Speed, $0 tip</td><td data-label="You receive / cover">$100, instantly</td><td data-label="Extra cost">From $3.99</td><td data-label="Due on payday">From $103.99 debited</td></tr>
+          <tr><td data-label="Option">Let the bill overdraw the account</td><td data-label="You receive / cover">Bill is paid by the bank</td><td data-label="Extra cost">$35 overdraft fee</td><td data-label="Due on payday">Negative balance plus the bill amount</td></tr>
+        </tbody></table></div>
+      <p>On cost alone, the advance wins here — even the instant version, at from $103.99 debited on payday, costs far less than a $35 fee. But that only holds if the money is genuinely there on payday. If the debit leaves the next period short, you have moved the problem, not solved it.</p>
+
+      <h3>Alternatives people suggest before using an app</h3>
+      <ul>
+        <li><strong>Plasma donation.</strong> Selling plasma can put cash in hand the same week. It takes time, and not everyone is eligible to donate.</li>
+        <li><strong>Overtime or extra shifts.</strong> An extra shift adds money instead of moving it forward from payday.</li>
+        <li><strong>Payment extensions.</strong> Many utilities, landlords, and lenders will move a due date or agree a short plan if you call before you miss the payment. Get any agreement in writing.</li>
+        <li><strong>Calling 211.</strong> Dial 211 anywhere in the US for a confidential referral to local help with rent, utilities, and food. For a bigger shortfall, it can help more than a $100 advance.</li>
+        <li><strong>Borrowing from family.</strong> It can feel awkward, but it carries no fee and no automatic payday debit. Name a repayment date — and keep it.</li>
+      </ul>
+
+      <h3>Who an advance suits — and who should skip it</h3>
+      <ul>
+        <li><strong>It may suit you if:</strong> the shortfall is small, one-off, and caused by timing — a bill landing a few days before payday, not a gap that repeats every month.</li>
+        <li><strong>It may suit you if:</strong> confirmed pay is coming in that covers the advance, plus any fee and tip, with enough left for the rest of the period.</li>
+        <li><strong>Skip it if:</strong> your regular spending is already more than your pay. An advance does not close that gap; it makes the next paycheck smaller.</li>
+        <li><strong>Skip it if:</strong> you would need another advance straight after payday. That cycle is a sign to use the alternatives above, or 211, instead.</li>
+        <li><strong>Skip it if:</strong> the purchase can wait until payday, or you are not sure the pay is coming. Do not take on a payday debit against uncertain income.</li>
+      </ul>
+
+      <h3>FAQs: the limit questions readers ask most</h3>
+      <h4>How is my limit set?</h4>
+      <p>EarnIn sets a personal limit based on the income and work it can verify from your connected bank account and, where relevant, your hours. Two people on the same app can see very different amounts, both under the $200-a-day and $1,000-per-pay-period maximums.</p>
+      <h4>What affects my limit?</h4>
+      <p>Your earnings, how regularly you are paid, the hours the app can verify, and your state all play a part. State maximums can cap you below the headline figures — $150 in Maryland and $100 in New York and Washington, DC, for example.</p>
+      <h4>Why did my limit change?</h4>
+      <p>Because the things it is based on changed. Fewer hours, a change in pay, or an irregular deposit can lower it; steadier earnings can raise it. It is the app repricing what it can verify, not a penalty — and no limit is guaranteed to stay the same.</p>
+      <h4>How can I raise my limit?</h4>
+      <p>There is no shortcut or fee that buys a higher limit. What helps is the picture the app checks: keeping your pay depositing into the connected account, keeping your hours and employment details up to date and verifiable, and using the app over time. Even then, you cannot go above the daily, pay-period, and state maximums that apply to you.</p>
+
+      <h3>The honest summary</h3>
+      <p>A cash advance app is a timing tool, not extra money. For a one-off $100 gap, a Cash Out with a standard transfer and a $0 tip can cost less than a $35 overdraft fee — but it is not simply “free” if you pay for Lightning Speed or leave a tip, and the full advance, plus any fee and tip, comes straight back out on payday. Check your state’s availability and your own limit first, try the no-debit alternatives when the gap is bigger than timing, and skip the advance if next payday cannot comfortably absorb it.</p>
+      <p class="small" style="font-family:-apple-system,sans-serif">Note: Limits, fees, and availability are as shown on EarnIn’s site at the time of writing. Check the figures shown in the app for your own account before you Cash Out.</p>
+    </div>
+    <a class="btn light" href="#article-2">Next: Article 2 ↓</a>
+<footer>
+<p>This page contains no affiliate links. Figures are as published by each company and can change; check the terms shown in the app for your own account before taking an advance. This is general information, not financial advice.</p>
+</footer>
+</main>
+</body>
+</html>
