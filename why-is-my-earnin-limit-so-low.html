@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Why your EarnIn Cash Out limit starts low, the seven real reasons, and what actually raises it." />
+<title>Why Is My EarnIn Limit So Low? 7 Real Reasons</title>
+<style>
+:root{
+  --bg:#ffffff; --surface:#f4f6f4; --surface2:#eef2ee; --ink:#17211b; --muted:#5c6b60;
+  --line:#dce3dc; --accent:#0e6b47; --accent-ink:#ffffff; --accent-soft:#e3f0e8;
+  --warn-bg:#fdf3e3; --warn-line:#ecd9ae; --warn-ink:#6b4e12;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#121613; --surface:#1a201b; --surface2:#222a23; --ink:#e9ede9; --muted:#a7b3a9;
+    --line:#2e3830; --accent:#4cc38a; --accent-ink:#0c1a12; --accent-soft:#1d2f24;
+    --warn-bg:#2c2412; --warn-line:#5a4a22; --warn-ink:#e8cf8a;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.topnav{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.topnav a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);min-height:36px;display:inline-flex;align-items:center}
+.topnav a:first-child{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.08;letter-spacing:-.02em;margin:28px 0 10px;font-weight:800}
+.lede{font-size:18px;color:var(--muted);margin:0 0 18px;max-width:680px}
+.answer{background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 16px;margin:22px 0}
+.answer h2{margin:0 0 8px;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.answer p{margin:0 0 10px;font-size:16.5px}
+.answer p:last-child{margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.card h3{margin:0 0 6px;font-size:17px;line-height:1.3}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.meta{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:14px;margin-top:12px}
+.btn.light{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.notice{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:var(--radius);padding:16px 18px;margin:18px 0;font-size:15px}
+.notice strong{color:inherit}
+section{padding:26px 0 8px;border-top:1px solid var(--line);margin-top:26px}
+section:first-of-type{border-top:none}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+h2.sec{font-size:clamp(24px,4.5vw,32px);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 16px}
+.article-body{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:17.5px;line-height:1.75}
+.article-body h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:20px;line-height:1.3;margin:28px 0 8px}
+.article-body h4{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;margin:20px 0 6px}
+.article-body p{margin:0 0 14px}
+.article-body ul{margin:0 0 16px;padding-left:22px}
+.article-body li{margin-bottom:8px}
+.article-body .callout{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:18px 0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:15px;line-height:1.6}
+.table-wrap{margin:16px 0 22px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+th,td{text-align:left;padding:11px 13px;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-size:13px;letter-spacing:.02em}
+tr:last-child td{border-bottom:none}
+@media(max-width:640px){
+  table,thead,tbody,tr,th,td{display:block;width:100%}
+  thead{display:none}
+  tr{border-bottom:1px solid var(--line);padding:8px 0}
+  tr:last-child{border-bottom:none}
+  td{border-bottom:none;padding:5px 13px}
+  td::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+  td:first-child{font-weight:700}
+}
+.plan-table td:first-child{white-space:nowrap;font-weight:700}
+.badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.03em;padding:3px 9px;border-radius:999px;vertical-align:middle}
+.badge.done{background:var(--accent);color:var(--accent-ink)}
+.badge.planned{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.badge.research{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line)}
+dl.where{display:grid;grid-template-columns:170px 1fr;gap:10px 18px;margin:16px 0}
+@media(max-width:640px){dl.where{grid-template-columns:1fr;gap:4px} dl.where dd{margin:0 0 12px}}
+dl.where dt{font-weight:700}
+dl.where dd{margin:0;color:var(--ink)}
+.small{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 34px;color:var(--muted);font-size:14px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.toc a{font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 13px;min-height:36px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Site"><div class="wrap">
+  <a href="index.html">Cash Advance Guides</a>
+  <a href="how-cash-advance-apps-work.html">How cash advance apps work</a>
+  <a href="earnin-vs-dave-vs-brigit.html">EarnIn vs Dave vs Brigit</a>
+  <a href="why-is-my-earnin-limit-so-low.html">Why is my EarnIn limit so low?</a>
+</div></nav>
+<main class="wrap">
+<h1>Why Is My EarnIn Limit So Low? 7 Real Reasons (and What Actually Raises It)</h1>
+<div class="article-body">
+<p>If your EarnIn limit is $50 or $100 while the ads talk about hundreds, nothing is necessarily wrong with your account. EarnIn&#x27;s Cash Out ceiling is up to $200 per day and up to $1,000 per pay period, and limits vary by user. Most new members start far below the ceiling — commonly around $50–$100 — and the limit moves based on what EarnIn can verify about your pay, your bank account, and your repayment history.</p>
+<div class="callout"><strong>Disclosure:</strong> this page contains an affiliate link. If you sign up through it, I may earn a commission at no extra cost to you. That does not change the figures below — check your own limit and fees in the app before you Cash Out. This is general information, not financial advice.</div>
+<p>One figure causes most of the confusion: $1,500 per pay period is not the Cash Out limit. That number belongs to Live Pay on the EarnIn Card, a separate feature that pays in real time as you work. If you are using Cash Out, work with the $200/day and $1,000/pay-period ceilings, and expect your personal limit to start well under them.</p>
+<p>Here are the seven reasons a limit usually sits low.</p>
+<h3>1. Your account is new</h3>
+<p>EarnIn has little history to judge you on, so it starts small. This is the most common reason and the one you cannot shortcut. A limit that starts at $50–$100 and rises over several pay cycles is normal behaviour, not a penalty.</p>
+<h3>2. Your hours are not fully verified</h3>
+<p>Cash Out is based on earnings EarnIn can confirm you have already worked. Timesheet gaps, location checks that fail, or an employer EarnIn cannot verify cleanly all reduce the earnings it will count — and a lower verified-earnings figure means a lower limit, even if you actually worked the hours.</p>
+<h3>3. Your pay amount or frequency is hard to read</h3>
+<p>EarnIn looks at the direct deposits it can see. Irregular pay, changing pay dates, or income that does not arrive as a regular direct deposit into the linked account makes your pay pattern harder to verify, and limits stay conservative until a consistent pattern builds up.</p>
+<h3>4. Your bank balance history works against you</h3>
+<p>A balance that frequently runs low or overdrafts signals risk. EarnIn&#x27;s own guidance points the same way: a positive balance, consistent direct deposit, and on-time repayment are what raise a Max over time. If your account was negative recently, expect the limit to reflect that until a few clean cycles pass.</p>
+<h3>5. Your state caps the daily maximum</h3>
+<p>Limits vary by state. The Daily Max is up to $200 in most states, but lower in some — for example $150 in Maryland and $100 in New York and DC. If you are in a capped state, no amount of good history takes the daily limit above your state&#x27;s ceiling.</p>
+<h3>6. You have a Cash Out that has not been repaid yet</h3>
+<p>Money already taken out counts against what you can take next. Until payday arrives and the debit repays what you owe, your available limit is reduced. Stacking Cash Outs before repayment is also how the payday debit grows bigger than people expect, so treat a low available limit mid-cycle as information, not a problem to work around with another app.</p>
+<h3>7. Your employer or payroll pattern changed</h3>
+<p>A new job, a switch in payroll provider, or a change in how your pay is deposited can reset what EarnIn can verify. The limit often dips until the new pattern shows a few consistent deposits.</p>
+<h3>What actually raises it</h3>
+<p>There is no trick, and anyone selling one is wasting your money. The things that move a limit are boring and cumulative: keep direct deposit landing in the same linked account, keep the balance positive where you can, repay on time every cycle, verify your hours properly, and avoid running several cash-advance apps at once — EarnIn can see other apps debiting your account, and that works against you.</p>
+<p>Temporary increases also exist through milestones, but treat those as temporary. They expire, and planning around a temporary Max is how people get caught short.</p>
+<h3>The fee maths while you wait</h3>
+<p>A low limit makes the fee decision more important, not less. Standard transfer is free and takes 1–3 business days. Lightning Speed starts from $3.99. Tips are optional and do not affect your limit, so set the tip to $0 unless you genuinely want to pay it.</p>
+<p>On a $100 Cash Out, paying $3.99 or more for instant delivery is about 4% for getting your own pay a few days early. That only beats the alternatives if a late fee or overdraft would cost you more — and the cheapest option is usually asking the biller for a one-time extension first, then the free standard transfer, with Lightning Speed last.</p>
+<h3>A note on older figures you may have seen</h3>
+<p>You may have seen $150/day and $750 between paydays quoted, including in an official EarnIn post from June 2026. Those are older, lower figures. Limits and features change, which is why the only number that matters is the one in your app today. A deposit-account route can also change the pay-period maximum, so check which setup your account actually has before comparing your limit with anyone else&#x27;s.</p>
+<h3>The honest summary</h3>
+<p>A low EarnIn limit usually means EarnIn cannot yet verify enough — new account, unverified hours, irregular deposits, low balance history, a state cap, an unpaid Cash Out, or a payroll change. Fix the verifiable things, repay on time, and give it a few pay cycles. And if the limit is lower than the bill you are trying to cover, that is a sign to call the biller or dial 211 for free local help, not to stack a second app on top.</p>
+<div class="callout"><strong>Check your own EarnIn limit:</strong> eligibility and limits vary by user and state, and new users commonly start around $50–$100. <a href="https://giftclick.org/?offer_id=4889&amp;aff_id=210375" rel="sponsored nofollow noopener" target="_blank">See EarnIn Cash Out</a> — standard transfer is free in 1–3 business days, Lightning Speed is from $3.99, and tips are optional.</div>
+<p>Related guides: <a href="how-cash-advance-apps-work.html">How Cash Advance Apps Work</a> and <a href="earnin-vs-dave-vs-brigit.html">EarnIn vs Dave vs Brigit</a>.</p>
+</div>
+<footer>
+<p>This page contains an affiliate link, marked in the disclosure above. Figures are as published by EarnIn and can change; check the limit and terms shown in the app for your own account before taking an advance. This is general information, not financial advice.</p>
+</footer>
+</main>
+</body>
+</html>
